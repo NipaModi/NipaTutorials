@@ -25,3 +25,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://nipamodi.github.io/NipaTutorials/sitemap.xml

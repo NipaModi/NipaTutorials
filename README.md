@@ -7,7 +7,7 @@ Open index.html in a browser. All navigation, filters, FAQ accordions and the en
 
 ## Publish on GitHub Pages
 1. Create a public GitHub repository (for example, nipa-tutorials).
-2. Upload index.html, robots.txt, llms.txt, llm.txt, llms-full.txt, about.md and .nojekyll to its root folder and commit.
+2. Upload index.html, robots.txt, sitemap.xml, llms.txt, llm.txt, llms-full.txt, about.md and .nojekyll to its root folder and commit.
 3. Open Settings > Pages. Under Build and deployment, select Deploy from a branch, choose main and /(root), then Save.
 4. Once GitHub Pages finishes deploying, use the URL shown in Settings > Pages.
 
@@ -27,11 +27,11 @@ Upload both llms.txt and llm.txt to the repository root alongside index.html. Th
 
 The page contains static semantic HTML, location-specific metadata, an organization/teacher/service/FAQ JSON-LD graph, accessible links, and plain Markdown. All search and user-retrieval bots are permitted by the included robots policy; training crawlers have not been opted out.
 
-**Before publishing:** the final site URL is not known. Run the included standard-library Python script from the extracted folder once you know the exact public URL:
+**URL setup completed:** The live site is https://nipamodi.github.io/NipaTutorials/. The canonical URL, schema IDs, sitemap and machine-readable files have been finalized. The script is included for any future URL or content changes:
 
-    python3 setup_seo.py https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+    python3 setup_seo.py https://nipamodi.github.io/NipaTutorials/
 
-Use your actual public URL, not the example. This generates sitemap.xml with an absolute canonical homepage URL, adds the Sitemap directive to robots.txt, inserts the canonical / Open Graph URL metadata and resolves JSON-LD entity IDs. If you know the actual first-publication date, pass --published YYYY-MM-DD; optionally pass --modified YYYY-MM-DD when the content is updated. The script can safely be run again. Upload the generated sitemap.xml as well. The script itself is a local setup utility and need not be uploaded.
+The current public URL is already configured. If the public URL changes, use the new actual URL. This generates sitemap.xml with an absolute canonical homepage URL, adds the Sitemap directive to robots.txt, inserts the canonical / Open Graph URL metadata and resolves JSON-LD entity IDs. If you know the actual first-publication date, pass --published YYYY-MM-DD; optionally pass --modified YYYY-MM-DD when the content is updated. The script can safely be run again. Upload the generated sitemap.xml as well. The script itself is a local setup utility and need not be uploaded.
 
 **GitHub Pages note:** If your URL includes a project path, a robots.txt inside that repository is not the host-level robots.txt. Crawlers look at https://YOUR-USERNAME.github.io/robots.txt. Check the host-root robots.txt and any existing rules before editing it; a dedicated custom domain or user/organization Pages root can serve the policy at the correct path. If other projects share the host, avoid overriding their rules.
 

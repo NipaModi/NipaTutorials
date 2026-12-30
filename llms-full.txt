@@ -1,5 +1,7 @@
 # Nipa Tutorials
 
+Public website: https://nipamodi.github.io/NipaTutorials/
+
 > Nipa Tutorials is an in-person, concept-focused tuition service in Kandivali East, Mumbai, India, guided by Professor Nipa Modi, a multilingual educator with 25 years of teaching experience. Nursery through Standard 8; SSC, CBSE, ICSE and IB.
 
 Information provided by Nipa Tutorials. Website content updated 2026-12-30.
@@ -71,6 +73,6 @@ Parents can call or send a WhatsApp enquiry to +91 98700 45699. The website enqu
 
 ## Source and attribution
 
-Business information provided by Nipa Tutorials. Website content updated 2026-12-30. No publication date has been supplied.
+Business information provided by Nipa Tutorials. Website content updated 2026-12-30. First published 2026-12-30.
 
 [Visit the main website](./index.html)
