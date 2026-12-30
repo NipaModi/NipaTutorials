@@ -1,0 +1,46 @@
+# Nipa Tutorials
+
+> Nipa Tutorials is an in-person, concept-focused tuition service in Kandivali East, Mumbai, India, guided by Professor Nipa Modi, a multilingual educator with 25 years of teaching experience. Nursery through Standard 8; SSC, CBSE, ICSE and IB.
+
+Information provided by Nipa Tutorials. Website content updated 2026-12-30.
+
+## Teaching and academic support
+- English: grammar, reading comprehension, vocabulary and writing.
+- Mathematics: fundamentals, step-by-step problem solving, concept clarity and practice.
+- Hindi and Marathi: grammar, reading, comprehension and written practice.
+- Science: conceptual understanding with familiar, everyday examples.
+- Social Studies (SS): history, geography and civics.
+- All major school boards: SSC, CBSE, ICSE and IB.
+- Grades: Nursery, Junior KG, Senior KG, Standard 1, 2, 3, 4, 5, 6, 7 and 8.
+- Class explanations break complex topics into manageable steps and relatable examples. Professor Nipa Modi can explain concepts in English, Hindi or Gujarati when needed.
+- Personalized attention, a supportive learning environment, regular worksheets, homework checking, periodic examinations and practice tests.
+- Extra classes, subject-specific support and concept-focused training for students who need improvement.
+
+## Tuition and batches
+- Regular tuition is offline, in person.
+- Group batches: minimum 3 and maximum 5 children per batch.
+- Group discounts are available; ask via WhatsApp.
+- Parents may enquire about individual one-to-one tuition or group classes; availability is confirmed by the teacher.
+- Monday through Saturday, between 9 AM and 6 PM, India Standard Time.
+- Supplementary online YouTube membership video tutorials are available for selected students needing special concept training. Ask the teacher about relevant video access and membership details. No public video URL has been provided.
+- Fees, precise batch availability, demo class information and exact address are shared upon enquiry.
+
+## Contact and enquiry
+- Teacher: Professor Nipa Modi
+- Tuition name: Nipa Tutorials
+- Location: Kandivali East, Mumbai, Maharashtra, India. Contact the teacher for the exact address.
+- WhatsApp and phone: +91 98700 45699
+- WhatsApp enquiry: https://wa.me/919870045699
+- For batch enquiries: parent name, child grade, board, group or individual preference, child school start/end times and preferred tuition start/end times.
+- For concept support: specify the subject and exact topic requiring support. Parent phone and email are optional; email can be provided for follow-up about YouTube video access.
+- The site prepares a WhatsApp message for parents to review and send. It does not store enquiry details or automatically provide videos.
+
+
+## Website
+- [Complete Markdown information](./about.md)
+- [Home and complete teaching information](./index.html)
+- [Subjects](./index.html#subjects)
+- [Teaching approach](./index.html#approach)
+- [Batches and focused support](./index.html#batches)
+- [Frequently asked questions](./index.html#faq)
+- [Enquiry and contact](./index.html#contact)
